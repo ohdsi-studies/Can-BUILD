@@ -34,10 +34,49 @@ To use it:
    `DownloadAssets.R` (ATLAS cohort ID, local cohort ID, cohort name).
 3. Run the script from the project root.
 
+### Cohort setups
+
+The `setup` column in `cohortsToDownload` says what each cohort is used for. It
+can hold several values separated by `;`. `DownloadAssets.R` writes it to
+`inst/CohortSetups.csv`, and `CreateStrategusAnalysisSpecifications.R` reads that
+file, so no cohort IDs are hardcoded there. Run `DownloadAssets.R` first.
+
+| Setup | Used by | Cohorts |
+|---|---|---|
+| `target` | Characterization targets | Fiscal-year cohorts 1 and 2 |
+| `characterization` | Characterization outcomes (CohortIncidence) | The 18 `_ccd`, `_ccdr`, `_svDM`, `_svDMr` and `_svH` cohorts |
+| `diagnostics_mvp` | CohortDiagnostics, core run | One experiment per tutorial table: `Asthma_incEIB`, `COPD_incChronicBronchitis`, `Epilepsy_incStatus`, `Autism_incRett` |
+| `diagnostics_stretch` | CohortDiagnostics, added to the same run | The `_svH` comparators: `Asthma_svH`, `COPD_svH`, `Epilepsy_svH`, `Autism_svH` |
+| `diagnostics_extra` | CohortDiagnostics, extra | `COPD_incEmphysematousBronchitis`, `Epilepsy_incSeizureTypeHospital`, `Epilepsy_incSeizureDisorder` |
+
+The setups exist to control run time. CohortGenerator always generates every
+cohort so counts are available. `CreateStrategusAnalysisSpecifications.R` writes
+one specification per version, which changes only what CohortDiagnostics and
+Characterization analyse:
+
+| File | CohortDiagnostics | Characterization outcomes |
+|---|---|---|
+| `inst/analysisSpecifications_full.json` | MVP + stretch + extra | all 18 |
+| `inst/analysisSpecifications_reduced.json` | MVP + stretch | 16 (no Hypertension svDM/svDMr) |
+| `inst/analysisSpecifications_priority.json` | MVP only | 16 |
+
+Users pick a version by setting `studySpecificationFileName` in `config.yml`
+(default `analysisSpecifications_full.json`). To define another version, add an
+entry to `specificationVersions` at the top of the script and rerun it.
+To permanently change which setup a cohort belongs to, edit its `setup` value in
+`DownloadAssets.R` and rerun both scripts.
+
+Cohort IDs are grouped by phenotype: 1xx Autism, 2xx Asthma, 3xx Epilepsy,
+4xx COPD, 5xx Diabetes, 6xx Hypertension.
+
+CohortDiagnostics temporal characterization is on, with five windows relative to
+index: -365 to -31, -30 to -1, 0, 1 to 30 and 31 to 365 days. Demographics are
+computed once rather than per window.
+
 ## Create the analysis specification
 
 `CreateStrategusAnalysisSpecifications.R` builds the Strategus analysis
-specification and writes it to `inst/analysisSpecifications.json`. Run it from
+specification and writes `inst/analysisSpecifications_<version>.json` (see Cohort setups). Run it from
 the project root:
 
 ```r

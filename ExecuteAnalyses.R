@@ -82,7 +82,7 @@ workFolder <- file.path(workFolder, databaseName)
 cohortTableNames <- CohortGenerator::getCohortTableNames(cohortTable = cohortTableName)
 
 analysisSpecifications <- ParallelLogger::loadSettingsFromJson(
-  fileName = file.path("inst", "analysisSpecifications.json")
+  fileName = file.path("inst", config::get()$studySpecificationFileName)
 )
 
 executionSettings <- Strategus::createCdmExecutionSettings(

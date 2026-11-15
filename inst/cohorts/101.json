@@ -4,8 +4,7 @@
 		"CriteriaList" : [
 			{
 				"ConditionOccurrence" : {
-					"CodesetId" : 0,
-					"ConditionTypeExclude" : false
+					"ConditionSourceConcept" : 0
 				}
 			}
 		],
@@ -20,24 +19,542 @@
 	"ConceptSets" : [
 		{
 			"id" : 0,
-			"name" : "[BUILD] Autism spectrum disorder",
+			"name" : "Autism_ccd",
 			"expression" : {
 				"items" : [
 					{
 						"concept" : {
-							"CONCEPT_ID" : 439776,
-							"CONCEPT_NAME" : "Autism spectrum disorder",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "35919005",
+							"CONCEPT_ID" : 1568262,
+							"CONCEPT_NAME" : "Pervasive developmental disorders",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84",
 							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "3-char nonbill code"
 						},
 						"isExcluded" : false,
-						"includeDescendants" : true,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 35207254,
+							"CONCEPT_NAME" : "Autistic disorder",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 35207255,
+							"CONCEPT_NAME" : "Rett's syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.2",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 35207256,
+							"CONCEPT_NAME" : "Other childhood disintegrative disorder",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.3",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 35207257,
+							"CONCEPT_NAME" : "Asperger's syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.5",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 35207258,
+							"CONCEPT_NAME" : "Other pervasive developmental disorders",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.8",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 35207259,
+							"CONCEPT_NAME" : "Pervasive developmental disorder, unspecified",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.9",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44819543,
+							"CONCEPT_NAME" : "Autistic disorder, current or active state",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.00",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44821822,
+							"CONCEPT_NAME" : "Childhood disintegrative disorder, residual state",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44821823,
+							"CONCEPT_NAME" : "Other specified pervasive developmental disorders",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.8",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44822984,
+							"CONCEPT_NAME" : "Pervasive developmental disorders",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "3-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44825295,
+							"CONCEPT_NAME" : "Autistic disorder, residual state",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44825296,
+							"CONCEPT_NAME" : "Childhood disintegrative disorder, current or active state",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.10",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44825297,
+							"CONCEPT_NAME" : "Other specified pervasive developmental disorders, residual state",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.81",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44827659,
+							"CONCEPT_NAME" : "Autistic disorder",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44827660,
+							"CONCEPT_NAME" : "Unspecified pervasive developmental disorder, current or active state",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.90",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44833401,
+							"CONCEPT_NAME" : "Other specified pervasive developmental disorders, current or active state",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.80",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44833402,
+							"CONCEPT_NAME" : "Unspecified pervasive developmental disorder, residual state",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.91",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44835789,
+							"CONCEPT_NAME" : "Childhood disintegrative disorder",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44835790,
+							"CONCEPT_NAME" : "Unspecified pervasive developmental disorder",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "299.9",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542869,
+							"CONCEPT_NAME" : "Other childhood disintegrative disorder",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.3",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45562066,
+							"CONCEPT_NAME" : "Rett syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.2",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45571780,
+							"CONCEPT_NAME" : "Other pervasive developmental disorders",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.8",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45576562,
+							"CONCEPT_NAME" : "Asperger syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.5",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45581475,
+							"CONCEPT_NAME" : "Childhood autism",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595923,
+							"CONCEPT_NAME" : "Atypical autism",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595924,
+							"CONCEPT_NAME" : "Overactive disorder associated with mental retardation and stereotyped movements",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.4",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600762,
+							"CONCEPT_NAME" : "Pervasive developmental disorders",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 Hierarchy"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600763,
+							"CONCEPT_NAME" : "Pervasive developmental disorder, unspecified",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "F84.9",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					}
+				]
+			}
+		},
+		{
+			"id" : 1,
+			"name" : "InpatientVisit",
+			"expression" : {
+				"items" : [
+					{
+						"concept" : {
+							"CONCEPT_ID" : 262,
+							"CONCEPT_NAME" : "Emergency Room and Inpatient Visit",
+							"STANDARD_CONCEPT" : "S",
+							"STANDARD_CONCEPT_CAPTION" : "Standard",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "ERIP",
+							"DOMAIN_ID" : "Visit",
+							"VOCABULARY_ID" : "Visit",
+							"CONCEPT_CLASS_ID" : "Visit"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 9201,
+							"CONCEPT_NAME" : "Inpatient Visit",
+							"STANDARD_CONCEPT" : "S",
+							"STANDARD_CONCEPT_CAPTION" : "Standard",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "IP",
+							"DOMAIN_ID" : "Visit",
+							"VOCABULARY_ID" : "Visit",
+							"CONCEPT_CLASS_ID" : "Visit"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
 						"includeMapped" : false
 					}
 				]
@@ -45,22 +562,107 @@
 		}
 	],
 	"QualifiedLimit" : {
-		"Type" : "First"
-	},
-	"ExpressionLimit" : {
 		"Type" : "All"
 	},
-	"InclusionRules" : [],
-	"EndStrategy" : {
-		"DateOffset" : {
-			"DateField" : "EndDate",
-			"Offset" : 0
-		}
+	"ExpressionLimit" : {
+		"Type" : "First"
 	},
+	"InclusionRules" : [
+		{
+			"name" : "Qualifies: hospital record, or 2 physician claims",
+			"expression" : {
+				"Type" : "ANY",
+				"CriteriaList" : [
+					{
+						"Criteria" : {
+							"VisitOccurrence" : {
+								"CodesetId" : 1,
+								"VisitTypeExclude" : false
+							}
+						},
+						"StartWindow" : {
+							"Start" : {
+								"Coeff" : -1
+							},
+							"End" : {
+								"Days" : 0,
+								"Coeff" : -1
+							},
+							"UseIndexEnd" : false,
+							"UseEventEnd" : false
+						},
+						"EndWindow" : {
+							"Start" : {
+								"Days" : 0,
+								"Coeff" : -1
+							},
+							"End" : {
+								"Coeff" : 1
+							},
+							"UseIndexEnd" : false,
+							"UseEventEnd" : true
+						},
+						"RestrictVisit" : false,
+						"IgnoreObservationPeriod" : false,
+						"Occurrence" : {
+							"Type" : 2,
+							"Count" : 1,
+							"IsDistinct" : false
+						}
+					},
+					{
+						"Criteria" : {
+							"ConditionOccurrence" : {
+								"ConditionSourceConcept" : 0
+							}
+						},
+						"StartWindow" : {
+							"Start" : {
+								"Coeff" : -1
+							},
+							"End" : {
+								"Days" : 1,
+								"Coeff" : -1
+							},
+							"UseIndexEnd" : false,
+							"UseEventEnd" : false
+						},
+						"RestrictVisit" : false,
+						"IgnoreObservationPeriod" : false,
+						"Occurrence" : {
+							"Type" : 2,
+							"Count" : 1,
+							"IsDistinct" : true,
+							"CountColumn" : "START_DATE"
+						}
+					}
+				],
+				"DemographicCriteriaList" : [],
+				"Groups" : []
+			}
+		},
+		{
+			"name" : "Age 1-19 at index",
+			"expression" : {
+				"Type" : "ALL",
+				"CriteriaList" : [],
+				"DemographicCriteriaList" : [
+					{
+						"Age" : {
+							"Value" : 1,
+							"Op" : "bt",
+							"Extent" : 19
+						}
+					}
+				],
+				"Groups" : []
+			}
+		}
+	],
 	"CensoringCriteria" : [],
 	"CollapseSettings" : {
 		"CollapseType" : "ERA",
-		"EraPad" : 1
+		"EraPad" : 0
 	},
 	"CensorWindow" : {}
 }

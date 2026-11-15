@@ -74,3 +74,6 @@ errorReportSql.txt
 
 # JetBrains IDE
 .idea/
+
+# Site-specific execution scripts
+ExecuteAnalysis*.R

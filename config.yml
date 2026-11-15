@@ -8,7 +8,7 @@ default:
   evidenceSynthesisResultFolder: !expr file.path(getwd(), "evidenceSynthesis", "results")  # Folder will hold the evidence synthesis results
   evidenceSynthesisWorkFolder: !expr file.path(getwd(), "evidenceSynthesis", "strategusInternals")  # Folder will hold the evidence synthesis intermediate work files
   andromeda: !expr options(andromedaTempFolder = file.path(getwd(), "andromedaTemp"))
-  studySpecificationFileName: "analysisSpecifications.json"
+  studySpecificationFileName: "analysisSpecifications_full.json" # or _reduced.json, _priority.json (shorter runs)
   evidenceSynthesisSpecificationFileName: "esAnalysisSpecification.json"
   # Results database (used by the study coordinator scripts only). Left as
   # NULL when the OHDSI_RESULTS_DATABASE_* variables are not set, so that the

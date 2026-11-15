@@ -4,82 +4,4792 @@
 		"CriteriaList" : [
 			{
 				"ConditionOccurrence" : {
-					"CodesetId" : 10,
-					"First" : true,
-					"OccurrenceStartDate" : {
-						"Value" : "2010-01-01",
-						"Op" : "gte"
-					},
-					"ConditionTypeExclude" : false,
-					"VisitType" : [
-						{
-							"CONCEPT_ID" : 262,
-							"CONCEPT_NAME" : "Emergency Room and Inpatient Visit",
-							"STANDARD_CONCEPT" : null,
-							"STANDARD_CONCEPT_CAPTION" : "Unknown",
-							"INVALID_REASON" : null,
-							"INVALID_REASON_CAPTION" : "Unknown",
-							"CONCEPT_CODE" : "ERIP",
-							"DOMAIN_ID" : "Visit",
-							"VOCABULARY_ID" : "Visit",
-							"CONCEPT_CLASS_ID" : null
-						},
-						{
-							"CONCEPT_ID" : 9201,
-							"CONCEPT_NAME" : "Inpatient Visit",
-							"STANDARD_CONCEPT" : null,
-							"STANDARD_CONCEPT_CAPTION" : "Unknown",
-							"INVALID_REASON" : null,
-							"INVALID_REASON_CAPTION" : "Unknown",
-							"CONCEPT_CODE" : "IP",
-							"DOMAIN_ID" : "Visit",
-							"VOCABULARY_ID" : "Visit",
-							"CONCEPT_CLASS_ID" : null
-						},
-						{
-							"CONCEPT_ID" : 9203,
-							"CONCEPT_NAME" : "Emergency Room Visit",
-							"STANDARD_CONCEPT" : null,
-							"STANDARD_CONCEPT_CAPTION" : "Unknown",
-							"INVALID_REASON" : null,
-							"INVALID_REASON_CAPTION" : "Unknown",
-							"CONCEPT_CODE" : "ER",
-							"DOMAIN_ID" : "Visit",
-							"VOCABULARY_ID" : "Visit",
-							"CONCEPT_CLASS_ID" : null
-						}
-					]
+					"ConditionSourceConcept" : 0
 				}
 			},
 			{
 				"ConditionOccurrence" : {
-					"CorrelatedCriteria" : {
+					"ConditionSourceConcept" : 1
+				}
+			}
+		],
+		"ObservationWindow" : {
+			"PriorDays" : 0,
+			"PostDays" : 0
+		},
+		"PrimaryCriteriaLimit" : {
+			"Type" : "All"
+		}
+	},
+	"ConceptSets" : [
+		{
+			"id" : 0,
+			"name" : "EpilepsyHospital_ccd",
+			"expression" : {
+				"items" : [
+					{
+						"concept" : {
+							"CONCEPT_ID" : 725299,
+							"CONCEPT_NAME" : "Cyclin-Dependent Kinase-Like 5 Deficiency Disorder",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.42",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 725300,
+							"CONCEPT_NAME" : "Dravet syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.83",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 725301,
+							"CONCEPT_NAME" : "Dravet syndrome, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.833",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 725302,
+							"CONCEPT_NAME" : "Dravet syndrome, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.834",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786403,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786404,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786405,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786406,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C09",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786407,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786408,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786409,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C19",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102673,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.84",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102674,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.841",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102675,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.842",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102676,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.843",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102677,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.844",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568300,
+							"CONCEPT_NAME" : "Epilepsy and recurrent seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "3-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568301,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568302,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.00",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568303,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568304,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568305,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.10",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568306,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568307,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.2",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568308,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.20",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568309,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.21",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568310,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.3",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568311,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.30",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568312,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.31",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568313,
+							"CONCEPT_NAME" : "Absence epileptic syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568314,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568315,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568316,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy [impulsive petit mal]",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568317,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568318,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568319,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.4",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568320,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.40",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568321,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.41",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568322,
+							"CONCEPT_NAME" : "Epileptic seizures related to external causes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.5",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568323,
+							"CONCEPT_NAME" : "Epileptic seizures related to external causes, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.50",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568324,
+							"CONCEPT_NAME" : "Other epilepsy and recurrent seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.8",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568325,
+							"CONCEPT_NAME" : "Other epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.80",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568326,
+							"CONCEPT_NAME" : "Epileptic spasms",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.82",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568327,
+							"CONCEPT_NAME" : "Epilepsy, unspecified",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.9",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568328,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.90",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568329,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.91",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44819587,
+							"CONCEPT_NAME" : "Epilepsia partialis continua, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.71",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44820766,
+							"CONCEPT_NAME" : "Generalized convulsive epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44820767,
+							"CONCEPT_NAME" : "Other forms of epilepsy and recurrent seizures, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.81",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44823025,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with simple partial seizures, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.50",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44823026,
+							"CONCEPT_NAME" : "Other forms of epilepsy and recurrent seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.8",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44824160,
+							"CONCEPT_NAME" : "Generalized convulsive epilepsy, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.10",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44825337,
+							"CONCEPT_NAME" : "Generalized convulsive epilepsy, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44825338,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with complex partial seizures, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.40",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44825339,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with simple partial seizures, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.51",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44826555,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with complex partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.4",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44826556,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with simple partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.5",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44827697,
+							"CONCEPT_NAME" : "Infantile spasms",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.6",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44828876,
+							"CONCEPT_NAME" : "Epilepsia partialis continua, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.70",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44828877,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.91",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44829971,
+							"CONCEPT_NAME" : "Generalized nonconvulsive epilepsy, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44829972,
+							"CONCEPT_NAME" : "Epilepsy, unspecified",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.9",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44831129,
+							"CONCEPT_NAME" : "Infantile spasms, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.61",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44832279,
+							"CONCEPT_NAME" : "Generalized nonconvulsive epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44833444,
+							"CONCEPT_NAME" : "Generalized nonconvulsive epilepsy, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.00",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44834635,
+							"CONCEPT_NAME" : "Other forms of epilepsy and recurrent seizures, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.80",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44835838,
+							"CONCEPT_NAME" : "Infantile spasms, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.60",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44835839,
+							"CONCEPT_NAME" : "Epilepsia partialis continua",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.7",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44835840,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.90",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44837012,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with complex partial seizures, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.41",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45533135,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.201",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45538105,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.101",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45538106,
+							"CONCEPT_NAME" : "Other epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "D",
+							"INVALID_REASON_CAPTION" : "Invalid",
+							"CONCEPT_CODE" : "G40.819",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45538107,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.901",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542881,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.409",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542882,
+							"CONCEPT_NAME" : "Epileptic seizures related to external causes, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.501",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542883,
+							"CONCEPT_NAME" : "Special epileptic syndromes, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "D",
+							"INVALID_REASON_CAPTION" : "Invalid",
+							"CONCEPT_CODE" : "G40.511",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542884,
+							"CONCEPT_NAME" : "Other epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.804",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542885,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.911",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45547731,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45552523,
+							"CONCEPT_NAME" : "Localization-related (focal)(partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45552524,
+							"CONCEPT_NAME" : "Epileptic spasms, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.822",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557228,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.119",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557229,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.301",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557230,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.319",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557231,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.4",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557232,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.81",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557233,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.812",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557234,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A09",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45562082,
+							"CONCEPT_NAME" : "Special epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.5",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45562083,
+							"CONCEPT_NAME" : "Epilepsy, unspecified",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.9",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45566870,
+							"CONCEPT_NAME" : "Other epilepsy, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.803",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45566871,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.813",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45566872,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45571798,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.309",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45571799,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.814",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45571800,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.909",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45571801,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A19",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45576572,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.001",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45576573,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.209",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45576574,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.211",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45581487,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.311",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45581488,
+							"CONCEPT_NAME" : "Petit mal, unspecified, without grand mal seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.7",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45581489,
+							"CONCEPT_NAME" : "Epileptic spasms, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.823",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45581490,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586283,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.111",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586284,
+							"CONCEPT_NAME" : "Grand mal seizures, unspecified (with or without petit mal)",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.6",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586285,
+							"CONCEPT_NAME" : "Other epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.8",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586286,
+							"CONCEPT_NAME" : "Other epilepsy, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.801",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586287,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B09",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591170,
+							"CONCEPT_NAME" : "Localization-related (focal)(partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591171,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.109",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591172,
+							"CONCEPT_NAME" : "Localization-related (focal)(partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.2",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591173,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.411",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591174,
+							"CONCEPT_NAME" : "Special epileptic syndromes, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "D",
+							"INVALID_REASON_CAPTION" : "Invalid",
+							"CONCEPT_CODE" : "G40.519",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591175,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.811",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595935,
+							"CONCEPT_NAME" : "Epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 Hierarchy"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595936,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.219",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595937,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.419",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595938,
+							"CONCEPT_NAME" : "Epileptic spasms, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.821",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600777,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.3",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600778,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.401",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600779,
+							"CONCEPT_NAME" : "Other epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.802",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600780,
+							"CONCEPT_NAME" : "Other epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "D",
+							"INVALID_REASON_CAPTION" : "Invalid",
+							"CONCEPT_CODE" : "G40.809",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600781,
+							"CONCEPT_NAME" : "Epileptic spasms, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.824",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600782,
+							"CONCEPT_NAME" : "Other seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.89",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600783,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.919",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605537,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.009",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605538,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.011",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605539,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.019",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605540,
+							"CONCEPT_NAME" : "Epileptic seizures related to external causes, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.509",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605541,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605542,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B19",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					}
+				]
+			}
+		},
+		{
+			"id" : 1,
+			"name" : "EpilepsyPhysician_ccd",
+			"expression" : {
+				"items" : [
+					{
+						"concept" : {
+							"CONCEPT_ID" : 725299,
+							"CONCEPT_NAME" : "Cyclin-Dependent Kinase-Like 5 Deficiency Disorder",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.42",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 725300,
+							"CONCEPT_NAME" : "Dravet syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.83",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 725301,
+							"CONCEPT_NAME" : "Dravet syndrome, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.833",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 725302,
+							"CONCEPT_NAME" : "Dravet syndrome, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.834",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786403,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786404,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786405,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786406,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C09",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786407,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786408,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 786409,
+							"CONCEPT_NAME" : "Lafora progressive myoclonus epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.C19",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102673,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.84",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102674,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.841",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102675,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.842",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102676,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.843",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1102677,
+							"CONCEPT_NAME" : "KCNQ2-related epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.844",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568300,
+							"CONCEPT_NAME" : "Epilepsy and recurrent seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "3-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568301,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568302,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.00",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568303,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568304,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568305,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.10",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568306,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568307,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.2",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568308,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.20",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568309,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.21",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568310,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.3",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568311,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.30",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568312,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.31",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568313,
+							"CONCEPT_NAME" : "Absence epileptic syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568314,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568315,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568316,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy [impulsive petit mal]",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568317,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568318,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568319,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.4",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568320,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.40",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568321,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.41",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568322,
+							"CONCEPT_NAME" : "Epileptic seizures related to external causes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.5",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568323,
+							"CONCEPT_NAME" : "Epileptic seizures related to external causes, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.50",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568324,
+							"CONCEPT_NAME" : "Other epilepsy and recurrent seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.8",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568325,
+							"CONCEPT_NAME" : "Other epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.80",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568326,
+							"CONCEPT_NAME" : "Epileptic spasms",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.82",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568327,
+							"CONCEPT_NAME" : "Epilepsy, unspecified",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.9",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "4-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568328,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, not intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.90",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 1568329,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, intractable",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.91",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44819586,
+							"CONCEPT_NAME" : "Petit mal status",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.2",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44819587,
+							"CONCEPT_NAME" : "Epilepsia partialis continua, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.71",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44820766,
+							"CONCEPT_NAME" : "Generalized convulsive epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44820767,
+							"CONCEPT_NAME" : "Other forms of epilepsy and recurrent seizures, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.81",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44823025,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with simple partial seizures, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.50",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44823026,
+							"CONCEPT_NAME" : "Other forms of epilepsy and recurrent seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.8",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44824160,
+							"CONCEPT_NAME" : "Generalized convulsive epilepsy, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.10",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44825337,
+							"CONCEPT_NAME" : "Generalized convulsive epilepsy, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44825338,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with complex partial seizures, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.40",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44825339,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with simple partial seizures, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.51",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44826554,
+							"CONCEPT_NAME" : "Grand mal status",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.3",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44826555,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with complex partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.4",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44826556,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with simple partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.5",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44827697,
+							"CONCEPT_NAME" : "Infantile spasms",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.6",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44828876,
+							"CONCEPT_NAME" : "Epilepsia partialis continua, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.70",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44828877,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.91",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44829971,
+							"CONCEPT_NAME" : "Generalized nonconvulsive epilepsy, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44829972,
+							"CONCEPT_NAME" : "Epilepsy, unspecified",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.9",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44831129,
+							"CONCEPT_NAME" : "Infantile spasms, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.61",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44832279,
+							"CONCEPT_NAME" : "Generalized nonconvulsive epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44833444,
+							"CONCEPT_NAME" : "Generalized nonconvulsive epilepsy, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.00",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44834634,
+							"CONCEPT_NAME" : "Epilepsy and recurrent seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "3-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44834635,
+							"CONCEPT_NAME" : "Other forms of epilepsy and recurrent seizures, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.80",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44835838,
+							"CONCEPT_NAME" : "Infantile spasms, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.60",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44835839,
+							"CONCEPT_NAME" : "Epilepsia partialis continua",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.7",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "4-dig nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44835840,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, without mention of intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.90",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 44837012,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) epilepsy and epileptic syndromes with complex partial seizures, with intractable epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "345.41",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD9CM",
+							"CONCEPT_CLASS_ID" : "5-dig billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45533135,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.201",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45538105,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.101",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45538106,
+							"CONCEPT_NAME" : "Other epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "D",
+							"INVALID_REASON_CAPTION" : "Invalid",
+							"CONCEPT_CODE" : "G40.819",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45538107,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.901",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542881,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.409",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542882,
+							"CONCEPT_NAME" : "Epileptic seizures related to external causes, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.501",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542883,
+							"CONCEPT_NAME" : "Special epileptic syndromes, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "D",
+							"INVALID_REASON_CAPTION" : "Invalid",
+							"CONCEPT_CODE" : "G40.511",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542884,
+							"CONCEPT_NAME" : "Other epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.804",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45542885,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.911",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45547731,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45552523,
+							"CONCEPT_NAME" : "Localization-related (focal)(partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.1",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45552524,
+							"CONCEPT_NAME" : "Epileptic spasms, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.822",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557228,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.119",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557229,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.301",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557230,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.319",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557231,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.4",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557232,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.81",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char nonbill code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557233,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.812",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45557234,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A09",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45562082,
+							"CONCEPT_NAME" : "Special epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.5",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45562083,
+							"CONCEPT_NAME" : "Epilepsy, unspecified",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.9",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45566870,
+							"CONCEPT_NAME" : "Other epilepsy, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.803",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45566871,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.813",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45566872,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B01",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45571798,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.309",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45571799,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.814",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45571800,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.909",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45571801,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A19",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45576572,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.001",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45576573,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.209",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45576574,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.211",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45581487,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.311",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45581488,
+							"CONCEPT_NAME" : "Petit mal, unspecified, without grand mal seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.7",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45581489,
+							"CONCEPT_NAME" : "Epileptic spasms, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.823",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45581490,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586283,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.111",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586284,
+							"CONCEPT_NAME" : "Grand mal seizures, unspecified (with or without petit mal)",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.6",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586285,
+							"CONCEPT_NAME" : "Other epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.8",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586286,
+							"CONCEPT_NAME" : "Other epilepsy, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.801",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45586287,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B09",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591170,
+							"CONCEPT_NAME" : "Localization-related (focal)(partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.0",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591171,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.109",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591172,
+							"CONCEPT_NAME" : "Localization-related (focal)(partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.2",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591173,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.411",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591174,
+							"CONCEPT_NAME" : "Special epileptic syndromes, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "D",
+							"INVALID_REASON_CAPTION" : "Invalid",
+							"CONCEPT_CODE" : "G40.519",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45591175,
+							"CONCEPT_NAME" : "Lennox-Gastaut syndrome, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.811",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595935,
+							"CONCEPT_NAME" : "Epilepsy",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 Hierarchy"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595936,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.219",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595937,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.419",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45595938,
+							"CONCEPT_NAME" : "Epileptic spasms, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.821",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600777,
+							"CONCEPT_NAME" : "Generalized idiopathic epilepsy and epileptic syndromes",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.3",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10",
+							"CONCEPT_CLASS_ID" : "ICD10 code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600778,
+							"CONCEPT_NAME" : "Other generalized epilepsy and epileptic syndromes, not intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.401",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600779,
+							"CONCEPT_NAME" : "Other epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.802",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600780,
+							"CONCEPT_NAME" : "Other epilepsy, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "D",
+							"INVALID_REASON_CAPTION" : "Invalid",
+							"CONCEPT_CODE" : "G40.809",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600781,
+							"CONCEPT_NAME" : "Epileptic spasms, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.824",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600782,
+							"CONCEPT_NAME" : "Other seizures",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.89",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "5-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45600783,
+							"CONCEPT_NAME" : "Epilepsy, unspecified, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.919",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605537,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.009",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605538,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.011",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605539,
+							"CONCEPT_NAME" : "Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.019",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605540,
+							"CONCEPT_NAME" : "Epileptic seizures related to external causes, not intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.509",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605541,
+							"CONCEPT_NAME" : "Absence epileptic syndrome, intractable, with status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.A11",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 45605542,
+							"CONCEPT_NAME" : "Juvenile myoclonic epilepsy, intractable, without status epilepticus",
+							"STANDARD_CONCEPT" : "",
+							"STANDARD_CONCEPT_CAPTION" : "Unknown",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "G40.B19",
+							"DOMAIN_ID" : "Condition",
+							"VOCABULARY_ID" : "ICD10CM",
+							"CONCEPT_CLASS_ID" : "6-char billing code"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					}
+				]
+			}
+		},
+		{
+			"id" : 2,
+			"name" : "InpatientVisit",
+			"expression" : {
+				"items" : [
+					{
+						"concept" : {
+							"CONCEPT_ID" : 262,
+							"CONCEPT_NAME" : "Emergency Room and Inpatient Visit",
+							"STANDARD_CONCEPT" : "S",
+							"STANDARD_CONCEPT_CAPTION" : "Standard",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "ERIP",
+							"DOMAIN_ID" : "Visit",
+							"VOCABULARY_ID" : "Visit",
+							"CONCEPT_CLASS_ID" : "Visit"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					},
+					{
+						"concept" : {
+							"CONCEPT_ID" : 9201,
+							"CONCEPT_NAME" : "Inpatient Visit",
+							"STANDARD_CONCEPT" : "S",
+							"STANDARD_CONCEPT_CAPTION" : "Standard",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
+							"CONCEPT_CODE" : "IP",
+							"DOMAIN_ID" : "Visit",
+							"VOCABULARY_ID" : "Visit",
+							"CONCEPT_CLASS_ID" : "Visit"
+						},
+						"isExcluded" : false,
+						"includeDescendants" : false,
+						"includeMapped" : false
+					}
+				]
+			}
+		}
+	],
+	"QualifiedLimit" : {
+		"Type" : "All"
+	},
+	"ExpressionLimit" : {
+		"Type" : "First"
+	},
+	"InclusionRules" : [
+		{
+			"name" : "Qualifies: hospital record (age 20+), or 3 physician claims within 730 days (the 2 earlier on distinct dates 30+ days before the last)",
+			"expression" : {
+				"Type" : "ANY",
+				"CriteriaList" : [],
+				"DemographicCriteriaList" : [],
+				"Groups" : [
+					{
 						"Type" : "ALL",
 						"CriteriaList" : [
 							{
 								"Criteria" : {
 									"ConditionOccurrence" : {
-										"CodesetId" : 6,
-										"ConditionTypeExclude" : false,
-										"VisitType" : [
-											{
-												"CONCEPT_ID" : 9202,
-												"CONCEPT_NAME" : "Outpatient Visit",
-												"STANDARD_CONCEPT" : null,
-												"STANDARD_CONCEPT_CAPTION" : "Unknown",
-												"INVALID_REASON" : null,
-												"INVALID_REASON_CAPTION" : "Unknown",
-												"CONCEPT_CODE" : "OP",
-												"DOMAIN_ID" : "Visit",
-												"VOCABULARY_ID" : "Visit",
-												"CONCEPT_CLASS_ID" : null
-											}
-										]
+										"CorrelatedCriteria" : {
+											"Type" : "ALL",
+											"CriteriaList" : [
+												{
+													"Criteria" : {
+														"VisitOccurrence" : {
+															"CodesetId" : 2,
+															"VisitTypeExclude" : false
+														}
+													},
+													"StartWindow" : {
+														"Start" : {
+															"Coeff" : -1
+														},
+														"End" : {
+															"Days" : 0,
+															"Coeff" : -1
+														},
+														"UseIndexEnd" : false,
+														"UseEventEnd" : false
+													},
+													"EndWindow" : {
+														"Start" : {
+															"Days" : 0,
+															"Coeff" : -1
+														},
+														"End" : {
+															"Coeff" : 1
+														},
+														"UseIndexEnd" : false,
+														"UseEventEnd" : true
+													},
+													"RestrictVisit" : false,
+													"IgnoreObservationPeriod" : false,
+													"Occurrence" : {
+														"Type" : 2,
+														"Count" : 1,
+														"IsDistinct" : false
+													}
+												}
+											],
+											"DemographicCriteriaList" : [],
+											"Groups" : []
+										},
+										"ConditionSourceConcept" : 0
 									}
 								},
 								"StartWindow" : {
 									"Start" : {
-										"Days" : 1825,
+										"Days" : 0,
+										"Coeff" : -1
+									},
+									"End" : {
+										"Days" : 0,
+										"Coeff" : -1
+									},
+									"UseIndexEnd" : false,
+									"UseEventEnd" : false
+								},
+								"RestrictVisit" : false,
+								"IgnoreObservationPeriod" : false,
+								"Occurrence" : {
+									"Type" : 2,
+									"Count" : 1,
+									"IsDistinct" : false
+								}
+							}
+						],
+						"DemographicCriteriaList" : [
+							{
+								"Age" : {
+									"Value" : 20,
+									"Op" : "gte"
+								}
+							}
+						],
+						"Groups" : []
+					},
+					{
+						"Type" : "ALL",
+						"CriteriaList" : [
+							{
+								"Criteria" : {
+									"ConditionOccurrence" : {
+										"ConditionSourceConcept" : 1
+									}
+								},
+								"StartWindow" : {
+									"Start" : {
+										"Days" : 0,
+										"Coeff" : -1
+									},
+									"End" : {
+										"Days" : 0,
+										"Coeff" : -1
+									},
+									"UseIndexEnd" : false,
+									"UseEventEnd" : false
+								},
+								"RestrictVisit" : false,
+								"IgnoreObservationPeriod" : false,
+								"Occurrence" : {
+									"Type" : 2,
+									"Count" : 1,
+									"IsDistinct" : false
+								}
+							},
+							{
+								"Criteria" : {
+									"ConditionOccurrence" : {
+										"ConditionSourceConcept" : 1
+									}
+								},
+								"StartWindow" : {
+									"Start" : {
+										"Days" : 730,
 										"Coeff" : -1
 									},
 									"End" : {
@@ -93,1074 +4803,31 @@
 								"IgnoreObservationPeriod" : false,
 								"Occurrence" : {
 									"Type" : 2,
-									"Count" : 1,
-									"IsDistinct" : false
+									"Count" : 2,
+									"IsDistinct" : true,
+									"CountColumn" : "START_DATE"
 								}
 							}
 						],
 						"DemographicCriteriaList" : [],
 						"Groups" : []
-					},
-					"CodesetId" : 6,
-					"OccurrenceStartDate" : {
-						"Value" : "2010-01-01",
-						"Op" : "gte"
-					},
-					"ConditionTypeExclude" : false,
-					"VisitType" : [
-						{
-							"CONCEPT_ID" : 9202,
-							"CONCEPT_NAME" : "Outpatient Visit",
-							"STANDARD_CONCEPT" : null,
-							"STANDARD_CONCEPT_CAPTION" : "Unknown",
-							"INVALID_REASON" : null,
-							"INVALID_REASON_CAPTION" : "Unknown",
-							"CONCEPT_CODE" : "OP",
-							"DOMAIN_ID" : "Visit",
-							"VOCABULARY_ID" : "Visit",
-							"CONCEPT_CLASS_ID" : null
-						}
-					]
-				}
-			},
-			{
-				"DrugExposure" : {
-					"CorrelatedCriteria" : {
-						"Type" : "ALL",
-						"CriteriaList" : [
-							{
-								"Criteria" : {
-									"ConditionOccurrence" : {
-										"CodesetId" : 6,
-										"First" : true,
-										"ConditionTypeExclude" : false
-									}
-								},
-								"StartWindow" : {
-									"Start" : {
-										"Days" : 730,
-										"Coeff" : -1
-									},
-									"End" : {
-										"Days" : 0,
-										"Coeff" : 1
-									},
-									"UseIndexEnd" : false,
-									"UseEventEnd" : false
-								},
-								"RestrictVisit" : false,
-								"IgnoreObservationPeriod" : false,
-								"Occurrence" : {
-									"Type" : 2,
-									"Count" : 1,
-									"IsDistinct" : false
-								}
-							}
-						],
-						"DemographicCriteriaList" : [],
-						"Groups" : []
-					},
-					"CodesetId" : 12,
-					"First" : true,
-					"OccurrenceStartDate" : {
-						"Value" : "2010-01-01",
-						"Op" : "gte"
-					},
-					"DrugTypeExclude" : false
-				}
-			}
-		],
-		"ObservationWindow" : {
-			"PriorDays" : 0,
-			"PostDays" : 0
-		},
-		"PrimaryCriteriaLimit" : {
-			"Type" : "First"
-		}
-	},
-	"ConceptSets" : [
-		{
-			"id" : 6,
-			"name" : "[BUILD] Adult Epilepsy and Seizure Afebrile",
-			"expression" : {
-				"items" : [
-					{
-						"concept" : {
-							"CONCEPT_ID" : 380378,
-							"CONCEPT_NAME" : "Epilepsy",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "84757009",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 444413,
-							"CONCEPT_NAME" : "Febrile convulsion",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "41497008",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 44783583,
-							"CONCEPT_NAME" : "Generalized epilepsy with febrile seizures plus",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "699688008",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 377091,
-							"CONCEPT_NAME" : "Seizure",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "91175000",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 377101,
-							"CONCEPT_NAME" : "Simple febrile seizure",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "432354000",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
 					}
 				]
 			}
 		},
 		{
-			"id" : 10,
-			"name" : "[BUILD] Inpatient Epilepsy",
-			"expression" : {
-				"items" : [
-					{
-						"concept" : {
-							"CONCEPT_ID" : 4236312,
-							"CONCEPT_NAME" : "Complex partial epileptic seizure",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "407675009",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : false,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 380378,
-							"CONCEPT_NAME" : "Epilepsy",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "84757009",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 45757050,
-							"CONCEPT_NAME" : "Epilepsy in mother complicating pregnancy",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "100941000119100",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 444413,
-							"CONCEPT_NAME" : "Febrile convulsion",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "41497008",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 44783583,
-							"CONCEPT_NAME" : "Generalized epilepsy with febrile seizures plus",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "699688008",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 43531630,
-							"CONCEPT_NAME" : "Intractable absence seizures",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "68091000119102",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : false,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 46270370,
-							"CONCEPT_NAME" : "Refractory infantile spasms co-occurrent with status epilepticus",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "290881000119103",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 4029498,
-							"CONCEPT_NAME" : "Seizure disorder",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "128613002",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : false,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 377101,
-							"CONCEPT_NAME" : "Simple febrile seizure",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "432354000",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					}
-				]
-			}
-		},
-		{
-			"id" : 12,
-			"name" : "[BUILD] Adult Antiepileptic Drugs",
-			"expression" : {
-				"items" : [
-					{
-						"concept" : {
-							"CONCEPT_ID" : 740275,
-							"CONCEPT_NAME" : "carbamazepine",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "2002",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 790253,
-							"CONCEPT_NAME" : "clorazepate",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "2353",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 40192657,
-							"CONCEPT_NAME" : "Divalproex Sodium",
-							"STANDARD_CONCEPT" : "N",
-							"STANDARD_CONCEPT_CAPTION" : "Non-Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "N0000179722",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "NDFRT",
-							"CONCEPT_CLASS_ID" : "Chemical Structure"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 21604398,
-							"CONCEPT_NAME" : "ethotoin; oral",
-							"STANDARD_CONCEPT" : "C",
-							"STANDARD_CONCEPT_CAPTION" : "Classification",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "N03AB01",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "ATC",
-							"CONCEPT_CLASS_ID" : "ATC 5th"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 795661,
-							"CONCEPT_NAME" : "felbamate",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "24812",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 713192,
-							"CONCEPT_NAME" : "fosphenytoin",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "72236",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : true,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 705103,
-							"CONCEPT_NAME" : "lamotrigine",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "28439",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 711584,
-							"CONCEPT_NAME" : "levetiracetam",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "114477",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 702685,
-							"CONCEPT_NAME" : "mephobarbital",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "6758",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 759401,
-							"CONCEPT_NAME" : "methsuximide",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "47858",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 21604418,
-							"CONCEPT_NAME" : "oxcarbazepine; oral",
-							"STANDARD_CONCEPT" : "C",
-							"STANDARD_CONCEPT_CAPTION" : "Classification",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "N03AF02",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "ATC",
-							"CONCEPT_CLASS_ID" : "ATC 5th"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 740910,
-							"CONCEPT_NAME" : "phenytoin",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "8183",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 734354,
-							"CONCEPT_NAME" : "pregabalin",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "187832",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 751347,
-							"CONCEPT_NAME" : "primidone",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "8691",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 715458,
-							"CONCEPT_NAME" : "tiagabine",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "31914",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 742267,
-							"CONCEPT_NAME" : "topiramate",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "38404",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 745466,
-							"CONCEPT_NAME" : "valproate",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "40254",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 21604422,
-							"CONCEPT_NAME" : "valproic acid; systemic, rectal",
-							"STANDARD_CONCEPT" : "C",
-							"STANDARD_CONCEPT_CAPTION" : "Classification",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "N03AG01",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "ATC",
-							"CONCEPT_CLASS_ID" : "ATC 5th"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 21604437,
-							"CONCEPT_NAME" : "zonisamide; oral",
-							"STANDARD_CONCEPT" : "C",
-							"STANDARD_CONCEPT_CAPTION" : "Classification",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "N03AX15",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "ATC",
-							"CONCEPT_CLASS_ID" : "ATC 5th"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 19050832,
-							"CONCEPT_NAME" : "clobazam",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "21241",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 19087394,
-							"CONCEPT_NAME" : "lacosamide",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "623400",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 35604901,
-							"CONCEPT_NAME" : "brivaracetam",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "1739745",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 1510417,
-							"CONCEPT_NAME" : "cannabidiol",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "2045371",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 37497998,
-							"CONCEPT_NAME" : "cenobamate",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "2265690",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 37497998,
-							"CONCEPT_NAME" : "cenobamate",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "2265690",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 44507780,
-							"CONCEPT_NAME" : "eslicarbazepine",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "1482502",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 750119,
-							"CONCEPT_NAME" : "ethosuximide",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "4135",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 40239995,
-							"CONCEPT_NAME" : "ezogabine",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "1112990",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 797399,
-							"CONCEPT_NAME" : "gabapentin",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "25480",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 42904177,
-							"CONCEPT_NAME" : "perampanel",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "1356552",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 734275,
-							"CONCEPT_NAME" : "phenobarbital",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "8134",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 35200286,
-							"CONCEPT_NAME" : "stiripentol",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "2054968",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 19006586,
-							"CONCEPT_NAME" : "rufinamide",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "69036",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 19020002,
-							"CONCEPT_NAME" : "vigabatrin",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "14851",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 798874,
-							"CONCEPT_NAME" : "clonazepam",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "2598",
-							"DOMAIN_ID" : "Drug",
-							"VOCABULARY_ID" : "RxNorm",
-							"CONCEPT_CLASS_ID" : "Ingredient"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					}
-				]
-			}
-		},
-		{
-			"id" : 13,
-			"name" : "[BUILD] Intractable Epilepsy",
-			"expression" : {
-				"items" : [
-					{
-						"concept" : {
-							"CONCEPT_ID" : 40483317,
-							"CONCEPT_NAME" : "Refractory epilepsy",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "445355009",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					},
-					{
-						"concept" : {
-							"CONCEPT_ID" : 4309257,
-							"CONCEPT_NAME" : "Refractory localization-related epilepsy",
-							"STANDARD_CONCEPT" : "S",
-							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
-							"CONCEPT_CODE" : "422724001",
-							"DOMAIN_ID" : "Condition",
-							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
-						},
-						"isExcluded" : false,
-						"includeDescendants" : true,
-						"includeMapped" : false
-					}
-				]
-			}
-		}
-	],
-	"QualifiedLimit" : {
-		"Type" : "First"
-	},
-	"ExpressionLimit" : {
-		"Type" : "First"
-	},
-	"InclusionRules" : [
-		{
-			"name" : "Adult Age",
+			"name" : "Age 1+ at index",
 			"expression" : {
 				"Type" : "ALL",
 				"CriteriaList" : [],
 				"DemographicCriteriaList" : [
 					{
 						"Age" : {
-							"Value" : 18,
+							"Value" : 1,
 							"Op" : "gte"
 						}
 					}
 				],
-				"Groups" : []
-			}
-		},
-		{
-			"name" : "Additional Criteria",
-			"expression" : {
-				"Type" : "ANY",
-				"CriteriaList" : [
-					{
-						"Criteria" : {
-							"DrugExposure" : {
-								"CodesetId" : 12,
-								"DrugTypeExclude" : false
-							}
-						},
-						"StartWindow" : {
-							"Start" : {
-								"Days" : 0,
-								"Coeff" : 1
-							},
-							"End" : {
-								"Coeff" : 1
-							},
-							"UseIndexEnd" : false,
-							"UseEventEnd" : false
-						},
-						"RestrictVisit" : false,
-						"IgnoreObservationPeriod" : false,
-						"Occurrence" : {
-							"Type" : 2,
-							"Count" : 2,
-							"IsDistinct" : false
-						}
-					},
-					{
-						"Criteria" : {
-							"ConditionOccurrence" : {
-								"CodesetId" : 13,
-								"ConditionTypeExclude" : false
-							}
-						},
-						"StartWindow" : {
-							"Start" : {
-								"Days" : 0,
-								"Coeff" : 1
-							},
-							"End" : {
-								"Coeff" : 1
-							},
-							"UseIndexEnd" : false,
-							"UseEventEnd" : false
-						},
-						"RestrictVisit" : false,
-						"IgnoreObservationPeriod" : false,
-						"Occurrence" : {
-							"Type" : 2,
-							"Count" : 1,
-							"IsDistinct" : false
-						}
-					}
-				],
-				"DemographicCriteriaList" : [],
 				"Groups" : []
 			}
 		}

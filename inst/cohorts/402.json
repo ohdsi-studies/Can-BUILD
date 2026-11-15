@@ -4,8 +4,7 @@
 		"CriteriaList" : [
 			{
 				"ConditionOccurrence" : {
-					"CodesetId" : 0,
-					"ConditionTypeExclude" : false
+					"CodesetId" : 0
 				}
 			}
 		],
@@ -14,27 +13,27 @@
 			"PostDays" : 0
 		},
 		"PrimaryCriteriaLimit" : {
-			"Type" : "First"
+			"Type" : "All"
 		}
 	},
 	"ConceptSets" : [
 		{
 			"id" : 0,
-			"name" : "[BUILD] Chronic obstructive lung disease",
+			"name" : "COPD_svH",
 			"expression" : {
 				"items" : [
 					{
 						"concept" : {
 							"CONCEPT_ID" : 255573,
-							"CONCEPT_NAME" : "Chronic obstructive lung disease",
+							"CONCEPT_NAME" : "Chronic obstructive pulmonary disease",
 							"STANDARD_CONCEPT" : "S",
 							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
 							"CONCEPT_CODE" : "13645005",
 							"DOMAIN_ID" : "Condition",
 							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
+							"CONCEPT_CLASS_ID" : "Disorder"
 						},
 						"isExcluded" : false,
 						"includeDescendants" : true,
@@ -46,12 +45,12 @@
 							"CONCEPT_NAME" : "Emphysematous bronchitis",
 							"STANDARD_CONCEPT" : "S",
 							"STANDARD_CONCEPT_CAPTION" : "Standard",
-							"INVALID_REASON" : "V",
-							"INVALID_REASON_CAPTION" : "Valid",
+							"INVALID_REASON" : "",
+							"INVALID_REASON_CAPTION" : "Unknown",
 							"CONCEPT_CODE" : "185086009",
 							"DOMAIN_ID" : "Condition",
 							"VOCABULARY_ID" : "SNOMED",
-							"CONCEPT_CLASS_ID" : "Clinical Finding"
+							"CONCEPT_CLASS_ID" : "Disorder"
 						},
 						"isExcluded" : false,
 						"includeDescendants" : true,
@@ -62,12 +61,29 @@
 		}
 	],
 	"QualifiedLimit" : {
-		"Type" : "First"
+		"Type" : "All"
 	},
 	"ExpressionLimit" : {
 		"Type" : "First"
 	},
-	"InclusionRules" : [],
+	"InclusionRules" : [
+		{
+			"name" : "Age 35+ at index",
+			"expression" : {
+				"Type" : "ALL",
+				"CriteriaList" : [],
+				"DemographicCriteriaList" : [
+					{
+						"Age" : {
+							"Value" : 35,
+							"Op" : "gte"
+						}
+					}
+				],
+				"Groups" : []
+			}
+		}
+	],
 	"CensoringCriteria" : [],
 	"CollapseSettings" : {
 		"CollapseType" : "ERA",
